@@ -15,7 +15,7 @@ import re
 _ = load_dotenv()
 
 # Cargamos la Api KEY y Configuraramos Groq
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 # Se crea el cliente para hacer solicitudes a Groq
 client = Groq(api_key=GROQ_API_KEY)
