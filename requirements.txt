@@ -1,0 +1,9 @@
+shiny
+python-dotenv
+faicons
+chatlas[anthropic]
+groq
+reportlab
+markdown2
+# Temporary workaround so connect cloud will pick up latest version
+httpcore

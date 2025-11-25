@@ -1,0 +1,25 @@
+title: "Workout Plan Generator"
+description: "AI-powered personalized workout plan generator using Groq API"
+mode: core
+python_version: ">=3.10"
+packages:
+  - shiny
+  - python-dotenv
+  - faicons
+  - groq
+  - reportlab
+  - markdown2
+  - httpcore
+create_files:
+  - app-core.py
+  - requirements.txt
+  - .env.example
+  - README.md
+open_files:
+  - app-core.py
+parameters:
+  - id: api_key
+    label: "Groq API Key"
+    type: string
+    required: false
+    help: "Your Groq API key for AI workout generation"
